@@ -1,0 +1,17 @@
+syntax = "proto3";
+
+package metrics;
+
+service MetricsService {
+  rpc SendCpuLog (CpuLogRequest) returns (CpuLogResponse);
+}
+
+message CpuLogRequest {
+  int64 timestamp = 1;
+  double cpu_usage = 2;
+  string core_name = 3;
+}
+
+message CpuLogResponse {
+  bool success = 1;
+}

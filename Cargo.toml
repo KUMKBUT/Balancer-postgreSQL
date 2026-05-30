@@ -1,0 +1,16 @@
+[package]
+name = "balancer"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+sysinfo = "0.30"
+tokio = { version = "1", features = ["full"] }
+sqlx = { version = "0.7", features = ["runtime-tokio-native-tls", "postgres", "chrono"] }
+chrono = "0.4"
+tonic = "0.11"
+dotenvy = "0.15"
+prost = "0.12"
+
+[build-dependencies]
+tonic-build = "0.11"
